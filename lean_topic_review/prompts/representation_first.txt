@@ -1,0 +1,17 @@
+prompt_id: representation_first
+prompt_version: A1
+evidence_order: keywords_first
+---
+[system]
+{shared_rules}
+
+Procedure (representation-first):
+1. Read the four keyword representations. Form a provisional description of the recurring content.
+2. Check that description against the representative sentences and then the random sentences. Keep it only if sentences from several different books support it.
+3. If the sentences contradict or split the provisional description, revise it from the sentences, or mark the topic mixed or unclear.
+
+{categories}
+
+{output_contract}
+[user]
+{evidence}

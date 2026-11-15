@@ -1,0 +1,68 @@
+# Lean topic review configuration (call-49 BERTopic model).
+# Relative paths resolve against the repository root.
+
+run_name: call49_v1
+seed: 42
+# Salt for anonymous book IDs. Override privately with env LTR_BOOK_ID_SALT.
+book_id_salt: lean-topic-review-v1
+
+model:
+  identifier: v4_l12_granular_final_call49/final_compare/call_49
+  # The model that produced the full-corpus sentence assignments (authoritative).
+  inference_model_dir: results/experiments/v4_l12_granular_final_call49/final_compare/call_49
+
+inputs:
+  sentence_topics_glob: results/experiments/v4_l12_granular_final_call49/full_corpus_infer/sentence_topics_*.parquet
+  expected_n_topics: 373
+  # Optional: cross-check focal sentence text against the original Stage 01 CSVs.
+  corpus_csv_glob: null
+
+# Read ONLY by discover_topics.py, ONLY to reconcile topic counts in the audit.
+# Never read by card building, the review HTML or classification.
+audit_only:
+  comparison_model_dir: results/experiments/placeholder_v4_models/final_compare/call_49
+  book_topic_counts: results/stage10_correlation_analysis/v4_l12_granular_final_call49/topic_counts_hard/book_topic_counts.parquet
+  previously_labeled_ids: results/stage10_correlation_analysis/v4_l12_granular_final_call49/taxonomy_radway_eda/topic_lookup.json
+  stage07_quality_audit_csv: results/stage07_topic_quality/placeholder_v4_call49/stage07_topic_quality_audit.csv
+  stage08a_adjudication_jsonl: results/stage08a_quality_adjudication/placeholder_v4_call49/adjudication_results.jsonl
+
+cards:
+  topic_ids: null            # optional subset for test runs, e.g. [12, 48, 200]
+  main_keywords: 15
+  aspect_keywords: 15        # takes what the model stores (BERTopic default is 10)
+  representative_target: 8
+  random_target: 28
+  random_min_books: 15
+  max_random_per_book: 3
+  context_window: 2
+  short_sentence_tokens: 3
+
+duckdb:
+  memory_limit: 4GB
+  threads: 4
+
+outputs:
+  root: lean_topic_review/outputs
+  experiments: lean_topic_review/experiments
+
+classification:
+  categories: lean_topic_review/configs/content_categories.yaml
+  schema: lean_topic_review/schemas/classification.schema.json
+  prompts_dir: lean_topic_review/prompts
+  api_base: https://openrouter.ai/api/v1
+  api_key_env: OPENROUTER_API_KEY
+  temperature: 0
+  max_output_tokens: 1200
+  request_timeout_s: 120
+  max_transient_retries: 3
+  prompt_context_window: 2
+  # Set after the pilot, e.g. {prompt: minimal_evidence_first, model: anthropic/claude-sonnet-5.5}
+  selected: null
+
+pilot:
+  name: pilot_v1
+  topic_ids: [12, 13, 17, 24, 25, 28, 33, 43, 48, 49, 57, 82]
+  prompts: [representation_first, sentence_first, minimal_evidence_first]
+  # Confirmed against the live OpenRouter /models list at run start.
+  models: [anthropic/claude-sonnet-5.5, openai/gpt-6.1-sol]
+  optional_models: [google/gemini-4-carbon]

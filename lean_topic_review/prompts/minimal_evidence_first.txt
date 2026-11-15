@@ -1,0 +1,12 @@
+prompt_id: minimal_evidence_first
+prompt_version: C1
+evidence_order: keywords_first
+---
+[system]
+{shared_rules}
+
+{categories}
+
+{output_contract}
+[user]
+{evidence}

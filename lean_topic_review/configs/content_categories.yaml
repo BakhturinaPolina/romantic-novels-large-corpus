@@ -1,0 +1,74 @@
+# Broad descriptive content categories (version 1, provisional).
+# A category describes what the sentences are about. It is not a research construct.
+version: categories_v1
+
+categories:
+  - id: romantic_attraction_interaction
+    name: Romantic attraction and interaction
+    definition: Noticing, flirting with, desiring or interacting with someone in a way the text marks as romantic.
+    boundary: Use sexual_activity_intimacy only for explicit sexual acts or arousal; use body_appearance_sensations when the body is described without a romantic frame.
+
+  - id: sexual_activity_intimacy
+    name: Sexual activity and intimacy
+    definition: Sexual acts, undressing for sex, arousal and explicitly erotic physical contact.
+    boundary: Kissing or holding without sexual content belongs to romantic_attraction_interaction.
+
+  - id: emotions_psychological_states
+    name: Emotions and psychological states
+    definition: Named or displayed feelings, moods, thoughts, worries, memories and mental effort.
+    boundary: If the sentences describe bodily signs (tears, breathing, trembling) choose this only when the text ties them to a feeling; otherwise body_appearance_sensations.
+
+  - id: relationship_conflict_development
+    name: Relationship conflict and development
+    definition: Arguments, breakups, reconciliation, commitment, proposals, marriage and other changes in the state of a relationship.
+    boundary: Conflict that is not about the relationship itself goes to family_friendship_social or danger_violence_illness_crisis.
+
+  - id: care_support_reassurance
+    name: Care, support and reassurance
+    definition: Comforting, helping, protecting, looking after or reassuring someone.
+    boundary: Routine practical help with no supportive meaning belongs to everyday_activities_spaces.
+
+  - id: body_appearance_sensations
+    name: Body, appearance and physical sensations
+    definition: Physical appearance, clothing, grooming, body parts, physical sensations and bodily reactions.
+    boundary: See emotions_psychological_states for bodily signs of feeling and sexual_activity_intimacy for sexual contact.
+
+  - id: family_friendship_social
+    name: Family, friendship and social relationships
+    definition: Parents, children, siblings, friends, colleagues, communities and social events.
+    boundary: The couple's own relationship state belongs to relationship_conflict_development.
+
+  - id: work_money_material
+    name: Work, money and material circumstances
+    definition: Jobs, businesses, payment, debt, property, possessions and economic situation.
+    boundary: Domestic chores and errands belong to everyday_activities_spaces.
+
+  - id: everyday_activities_spaces
+    name: Everyday activities, spaces and routines
+    definition: Eating, drinking, cooking, travelling, rooms, houses, weather, objects and daily routines.
+    boundary: Speech and generic narrative actions belong to dialogue_discourse_generic_actions.
+
+  - id: danger_violence_illness_crisis
+    name: Danger, violence, illness and crises
+    definition: Threats, fights, weapons, injury, illness, death, accidents, crime and emergencies.
+    boundary: Supernatural combat belongs here only if the genre elements are incidental; otherwise supernatural_genre_worldbuilding.
+
+  - id: supernatural_genre_worldbuilding
+    name: Supernatural or genre-specific worldbuilding
+    definition: Magic, vampires, shifters, packs, fantasy or science-fiction settings, historical or other genre-specific world details.
+    boundary: Use this when the genre world is the recurring subject, not just the setting of other content.
+
+  - id: dialogue_discourse_generic_actions
+    name: Dialogue, discourse and generic actions
+    definition: Speech tags, conversational formulas, questions and answers, nodding, turning, walking and other generic narrative mechanics.
+    boundary: Use only when no more specific content recurs across the sentences.
+
+  - id: mixed_or_unclear
+    name: Mixed or unclear content
+    definition: The sentences do not share one recurring content, or the evidence is too thin to say.
+    boundary: Required when classification_status is unclear; allowed when it is mixed.
+
+statuses:
+  clear: One recurring content pattern is supported across multiple books.
+  mixed: Two or more distinct recurring patterns; the category is the dominant one or mixed_or_unclear.
+  unclear: No recurring pattern can be identified from the evidence.

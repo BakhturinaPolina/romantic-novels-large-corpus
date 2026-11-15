@@ -1,0 +1,17 @@
+prompt_id: sentence_first
+prompt_version: B1
+evidence_order: sentences_first
+---
+[system]
+{shared_rules}
+
+Procedure (sentence-first):
+1. Read the random sentences with their context first. Note what the focal sentences have in common, and in how many different books.
+2. Read the representative sentences and check whether they show the same pattern.
+3. Only then compare your description with the keyword representations. Keywords cannot override what the sentences show.
+
+{categories}
+
+{output_contract}
+[user]
+{evidence}

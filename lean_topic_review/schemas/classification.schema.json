@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "topic_classification",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "topic_id",
+    "short_content_label",
+    "primary_content_category",
+    "classification_status",
+    "brief_evidence_summary",
+    "supporting_sentence_ids"
+  ],
+  "properties": {
+    "topic_id": {"type": "integer"},
+    "short_content_label": {"type": "string", "minLength": 3, "maxLength": 80},
+    "primary_content_category": {
+      "type": "string",
+      "enum": [
+        "romantic_attraction_interaction",
+        "sexual_activity_intimacy",
+        "emotions_psychological_states",
+        "relationship_conflict_development",
+        "care_support_reassurance",
+        "body_appearance_sensations",
+        "family_friendship_social",
+        "work_money_material",
+        "everyday_activities_spaces",
+        "danger_violence_illness_crisis",
+        "supernatural_genre_worldbuilding",
+        "dialogue_discourse_generic_actions",
+        "mixed_or_unclear"
+      ]
+    },
+    "classification_status": {"type": "string", "enum": ["clear", "mixed", "unclear"]},
+    "brief_evidence_summary": {"type": "string", "minLength": 10, "maxLength": 600},
+    "supporting_sentence_ids": {
+      "type": "array",
+      "items": {"type": "string"},
+      "minItems": 1,
+      "maxItems": 6
+    }
+  }
+}

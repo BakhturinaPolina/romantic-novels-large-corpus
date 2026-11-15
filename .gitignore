@@ -49,6 +49,13 @@ transfer_bundle/
 # Archived legacy 100-novel pareto pretest scripts
 src/legacy/100_novels_script_legacy_pareto/
 
+# Lean topic review: private outputs (novel sentences, annotations, API responses)
+lean_topic_review/outputs/
+lean_topic_review/experiments/
+lean_topic_review/.venv/
+lean_topic_review/.uv-cache/
+**/human_review_edits*.jsonl
+
 # Stage09 input bundles (always track — human review + taxonomy mapping)
 !results/stage08_llm_labeling/**/stage09_input/
 !results/stage08_llm_labeling/**/stage09_input/**

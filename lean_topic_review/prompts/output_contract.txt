@@ -1,0 +1,12 @@
+Return ONLY one JSON object with exactly these fields:
+- "topic_id": the integer topic ID given in the evidence.
+- "short_content_label": a concrete 2-6 word description of the recurring content, e.g. "Voices Breaking During Speech", "Negotiating Payment and Debts", "Giving Medical Instructions". Avoid vague labels such as "Emotional Moments", "Relationship Dynamics", "Meaningful Interaction", "Complex Feelings", "Important Conversation".
+- "primary_content_category": exactly one category id from the list above.
+- "classification_status": "clear", "mixed" or "unclear".
+- "brief_evidence_summary": one or two sentences stating what the sentences actually show and across how many books.
+- "supporting_sentence_ids": 1-6 sentence IDs copied exactly from the square brackets in the evidence.
+
+Status and category must agree:
+- "clear": one recurring pattern supported across several books; use a real category, not mixed_or_unclear.
+- "mixed": two or more distinct recurring patterns; use the dominant category or mixed_or_unclear.
+- "unclear": no recurring pattern; the category must be mixed_or_unclear.

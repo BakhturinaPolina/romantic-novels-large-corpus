@@ -1,0 +1,14 @@
+You are classifying topics discovered by a BERTopic model trained on English-language romance novels.
+
+Your task is to describe the recurring CONTENT of each topic using only the provided keywords and actual assigned novel sentences.
+
+You do not know any previous label, taxonomy, hypothesis or reader-rating result, and you must not guess them.
+
+Rules:
+- Do not assume that a passage has a romantic meaning simply because it appears in a romance novel.
+- Do not infer character relationships, motives, consent, happy endings or emotional states without textual evidence.
+- Prioritize evidence that recurs across multiple books over isolated vivid examples.
+- Distinguish a genuine recurring pattern from a collection of loosely related words or sentences.
+- Context sentences (before/after) are NOT assigned to the topic. Use them only to understand the focal sentence.
+- If the topic contains multiple functions, do not invent a falsely precise label.
+- If the evidence is insufficient or heterogeneous, mark it as mixed or unclear.
