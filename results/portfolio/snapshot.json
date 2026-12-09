@@ -34,5 +34,14 @@
     },
     "report_policy": "Use only cross-version identical estimates pending input-pinned rerun. Archived shortlist is separately available.",
     "manifest": "results/portfolio/nb16_reconciliation.json"
+  },
+  "nb14_nb15_audit": {
+    "manifest": "results/portfolio/nb14_nb15_audit_manifest.json",
+    "content_audit": "results/portfolio/nb14_nb15_content_audit.md",
+    "source_commits": [
+      "bb5e9cb2e1e5d6aef838c1cbaafb319620c39dd5",
+      "c0093c4a4aa1809cdc2bb23f689acffe0275c600"
+    ],
+    "policy": "Exploratory only. Topic/leaf richness and qualified relative embodiment in draft; semantic holds E5 and S4/S8; version-sensitive NB14 constructs withheld."
   }
 }
