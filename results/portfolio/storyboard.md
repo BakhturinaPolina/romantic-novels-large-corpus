@@ -26,3 +26,7 @@ Presentation v2 / presentation_suite: commits confirm existence, but individual 
 
 ## Implementation
 One offline HTML file (inline CSS, SVG or native HTML charts, no network dependencies). Source links point to pinned source snapshot; use relative links only for tracked resources. Mobile-first, accessible tables, no red/green-only encoding, distinct uncertainty and measurement labels. Draft branch, no Pages activation yet. Main README changes after reconciliation. No duplicate HTML reports.
+
+## Version reconciliation update
+
+The August NB16 shortlist has been recovered from the pinned 12 September commit (same notebook as 31 August). Nine shortlist rows agree exactly at displayed precision with September. The draft uses grooming, felt body, looked-at body and relational darkness; do not publish the historical affection, explicit-sex or tenderness channel coefficients until a controlled rerun. See nb16_reconciliation.md and nb16_recovered_shortlist.csv. No change to NB13 H1–H6 verdicts.
