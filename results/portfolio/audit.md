@@ -29,3 +29,7 @@ Reconcile NB16 versions before publishing any conflicting claims; no silent edit
 ## Follow-up audit: version history resolved
 
 See [NB16 reconciliation](nb16_reconciliation.md). The README describes the 76-feature August notebook; the September visualization rerun changed the gate registry and fitted outputs (74 features). August is the internally consistent historical candidate (21/21 gates vs NB13/coverage; September 15/21). Nine shortlist feature estimates and intervals agree across saved revisions. Exact cause and canonical rerun remain open. The original CSV paths were absent, but tracked Parquet equivalents exist at pinned revisions. A read-only local pre/postflight check is in `scripts/portfolio/check_nb16_consistency.py`.
+
+## Follow-up audit: NB14–15
+
+See [substantive audit](nb14_nb15_content_audit.md). NB15 key displayed tables agree across the August/September revisions; semantic inspection identifies mixed E5 containment, S4/S8 social support and B2/B5 embodiment definitions. NB14 topic/leaf richness estimates agree; refined construct richness, driver models and waterfall do not. Exploratory delta intervals are book-level, not NB13 author-clustered. Use qualified felt/looked contrast and topic/leaf richness in draft; withhold clean suppression, family support and version-sensitive refined-construct claims. No raw-data rerun.
