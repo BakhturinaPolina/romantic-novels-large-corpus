@@ -24,5 +24,15 @@
   },
   "verification": "Saved executed notebook outputs inspected; no reruns or raw-data verification. Source CSVs requested from GitHub returned 404. Notebook cell indices zero-based.",
   "historical_pilot": "92-book billionaire pilot; not part of current analysis",
-  "publication": "Draft branch only; no novel text, raw ratings, or model weights added."
+  "publication": "Draft branch only; no novel text, raw ratings, or model weights added.",
+  "nb16_reconciliation": {
+    "candidate_commit": "bb5e9cb2e1e5d6aef838c1cbaafb319620c39dd5",
+    "conflicting_commit": "c0093c4a4aa1809cdc2bb23f689acffe0275c600",
+    "gate_matches": {
+      "august": "21/21",
+      "september": "15/21"
+    },
+    "report_policy": "Use only cross-version identical estimates pending input-pinned rerun. Archived shortlist is separately available.",
+    "manifest": "results/portfolio/nb16_reconciliation.json"
+  }
 }
