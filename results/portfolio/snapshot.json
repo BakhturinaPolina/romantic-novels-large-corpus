@@ -1,0 +1,28 @@
+{
+  "created": "2026-12-09",
+  "base_commit": "2aaddfb5aac21573629f72fe16a8bfc10ccdd5c9",
+  "branch": "portfolio/report-draft-2026-12-09",
+  "run_id": "v4_l12_granular_final_call49",
+  "model": "call_49",
+  "corpus": "English-only v3",
+  "analysis_books": 15999,
+  "analysis_authors": 8263,
+  "rating_tiers": {
+    "low": 5389,
+    "middle": 5524,
+    "high": 5086
+  },
+  "primary_effect_gate": {
+    "absolute_cliffs_delta_min": 0.11,
+    "ci_excludes_zero": true,
+    "predicted_direction_required_for_parent_hypothesis": true
+  },
+  "sources": {
+    "notebooks/08_refined_construct_analysis/13_final_statistical_tests.ipynb": "c189a7b15bc58b9734e916f5f6e32c9f94c51417",
+    "notebooks/08_refined_construct_analysis/16_refined_goodreads_quality_reach.ipynb": "4e1f5c3a3bbac5698a8abad58138b870640dd15e",
+    "SCIENTIFIC_README.md": "63cc533637a0a0599f3bfbfcf1238284a8d88a7a"
+  },
+  "verification": "Saved executed notebook outputs inspected; no reruns or raw-data verification. Source CSVs requested from GitHub returned 404. Notebook cell indices zero-based.",
+  "historical_pilot": "92-book billionaire pilot; not part of current analysis",
+  "publication": "Draft branch only; no novel text, raw ratings, or model weights added."
+}
