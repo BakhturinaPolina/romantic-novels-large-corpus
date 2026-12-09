@@ -30,3 +30,7 @@ One offline HTML file (inline CSS, SVG or native HTML charts, no network depende
 ## Version reconciliation update
 
 The August NB16 shortlist has been recovered from the pinned 12 September commit (same notebook as 31 August). Nine shortlist rows agree exactly at displayed precision with September. The draft uses grooming, felt body, looked-at body and relational darkness; do not publish the historical affection, explicit-sex or tenderness channel coefficients until a controlled rerun. See nb16_reconciliation.md and nb16_recovered_shortlist.csv. No change to NB13 H1–H6 verdicts.
+
+## NB14–15 content audit update
+
+Add three linked narrative units: emotion functions (mixed E5 as construct-validity example), relative felt/looked body (qualified exploratory finding), and diversity at topic versus taxonomy resolution (stable cross-version evidence; raw/equal-budget/adjusted distinction). Social support as a semantic hold, not a confirmed substantive finding. Keep NB16 stable two-channel evidence separate from NB15 tier contrasts. See nb14_nb15_content_audit.md.
