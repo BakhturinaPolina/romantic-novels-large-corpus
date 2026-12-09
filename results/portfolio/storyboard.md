@@ -34,3 +34,9 @@ The August NB16 shortlist has been recovered from the pinned 12 September commit
 ## NB14–15 content audit update
 
 Add three linked narrative units: emotion functions (mixed E5 as construct-validity example), relative felt/looked body (qualified exploratory finding), and diversity at topic versus taxonomy resolution (stable cross-version evidence; raw/equal-budget/adjusted distinction). Social support as a semantic hold, not a confirmed substantive finding. Keep NB16 stable two-channel evidence separate from NB15 tier contrasts. See nb14_nb15_content_audit.md.
+
+## Editorial revision v0.2
+
+The standalone report now starts with an executive summary, then Part I (corpus, two outcomes, stable paired coefficients) and Part II (theory-to-construct refinement, component effects, embodiment, emotion, diversity, engineering). All plots are inline HTML/CSS and generated from existing registered values, with exact tables in expandable sections. The source index links to pinned notebooks; the audit files remain separate. The language-filtering manifest now supports 16,460 assessed / 16,000 retained; NB13 supports 15,999 analysed. NB00 and README disagree about the final exclusion reason, so it is not asserted. NB00 metadata (16,000 frame) is explicitly labelled as distinct from the final analysis. No new model execution, new annotation, or canonical result selection.
+
+Static HTML checks: {"bytes":58843,"unique_ids":true,"anchors_resolved":true,"figures":9,"figures_closed":9,"forest_rows":33,"details":7,"details_closed":7,"no_remote_runtime":true,"no_placeholder":true,"body_closed":true}. Browser rendering and screen-reader testing are still pending. Draft status remains explicit; no GitHub Pages or main merge.
