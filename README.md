@@ -7,6 +7,13 @@ Neural topic modeling pipeline for analyzing romance novels and correlating them
 
 **Research Question:** Which thematic patterns differentiate highly-rated romance novels from lower-rated ones?
 
+
+## Research portfolio (working draft)
+
+[**What Gets Read Is Not What Gets Loved — standalone HTML report**](docs/index.html) summarizes the current 15,999-book analysis, reader appreciation vs reach, measurement refinement and exploratory results. Download `docs/index.html` and open it in a browser; no Python, model files or internet connection are needed to view the report itself. Links to the supporting notebooks require internet access.
+
+The report is an editorial draft based on saved notebook outputs, not a fresh statistical run. See the [evidence registry](results/portfolio/evidence_registry.csv), [audit](results/portfolio/audit.md) and [research snapshot](results/portfolio/snapshot.json) for provenance and unresolved version/measurement issues. The older v2 cohort descriptions below refer to upstream pipeline stages, not the current v3 analytical sample.
+
 ## Quick Start
 
 ```bash
