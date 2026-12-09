@@ -1,0 +1,28 @@
+# Portfolio report storyboard — draft v0.1
+
+Goal: one English, standalone HTML report, suitable for research applications. Lead with scientific question and findings; make the engineering contribution inspectable. Only checked NB13/16 results enter current HTML; documentation-only and conflicting claims remain in the registry.
+
+| Section | Narrative question | Evidence / visual | Status |
+|---|---|---|---|
+| 1. Inside the corpus | What was analysed? | NB13 frame and rating-tier counts; add manifest-based cohort flow | Partial |
+| 2. Popularity is not appreciation | Why separate the outcomes? | NB16 cell 6 correlation; cell 24 residual quadrant counts | Ready |
+| 3. What differs between the channels? | Can a theme have opposite associations? | NB16 cell 32 grooming paired coefficients + CIs; raw sensitivity cell 30 | Ready for single example |
+| 4. Six hypotheses, no simple answers | What survived semantic refinement? | NB13 cells 6/17 before-after verdict table; primary forest | Ready |
+| 5. A topic is not yet a literary concept | Why did the hypotheses change? | NB13 cell 9 component contrasts and measurement gate; add validated example from NB01–06 | Partial |
+| 6. Explore topics | What can a reviewer inspect? | lean_topic_review pipeline; synthetic/cleared examples only; separate pending human validation | Planned |
+| 7. Behind the analysis | How was it built and how far can claims go? | Corpus design, GPU pipeline, hard assignment, compositionality, author-cluster inference; verify held-out results | Partial |
+
+## Figure inventory (embedded PNG confirmed in executed notebook; standalone output files not verified)
+- NB13 cell 7: primary_h1_h6_forest.png (preferred, reproduce from verified data)
+- NB16 cell 7: 01_two_channels_overview.png (preferred, verify annotations)
+- NB16 cell 24: 05_residual_quadrant_theme_heatmap.png (optional; draft uses quadrant counts instead)
+- NB16 cell 16: 03_refined_quality_reach_dumbbell.png (hold until reconciliation; use single checked grooming contrast)
+- NB16 cell 19: 06_stage10_stage11_refinement_comparison.png (hold pending registry check)
+- NB16 cell 30: 08_quality_measure_sensitivity.png (candidate; crop or rebuild for headline grooming)
+- NB16 cell 28: 07_richness_quality_vs_reach.png (optional, exploratory)
+- NB16 cell 15: 02_refined_quality_reach_quadrant.png (hold pending reconciliation)
+
+Presentation v2 / presentation_suite: commits confirm existence, but individual asset paths and rendered quality not yet verified. No copied images or unpublished excerpts in first draft.
+
+## Implementation
+One offline HTML file (inline CSS, SVG or native HTML charts, no network dependencies). Source links point to pinned source snapshot; use relative links only for tracked resources. Mobile-first, accessible tables, no red/green-only encoding, distinct uncertainty and measurement labels. Draft branch, no Pages activation yet. Main README changes after reconciliation. No duplicate HTML reports.
