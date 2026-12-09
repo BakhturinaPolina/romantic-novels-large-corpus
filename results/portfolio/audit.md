@@ -25,3 +25,7 @@ Scope: read-only audit of current saved NB13 and NB16 outputs, not a statistical
 
 ## Release gate
 Reconcile NB16 versions before publishing any conflicting claims; no silent edits to statistics, no new model training. Check NB14/15 and presentation_suite before extending the narrative. Use source-labelled confidence intervals; NB13 tier contrasts and NB16 standardized adjusted betas are different estimands. Do not equate reader ratings with objective literary quality. Never publish raw novel sentences, private annotations, API keys or model files that embed texts.
+
+## Follow-up audit: version history resolved
+
+See [NB16 reconciliation](nb16_reconciliation.md). The README describes the 76-feature August notebook; the September visualization rerun changed the gate registry and fitted outputs (74 features). August is the internally consistent historical candidate (21/21 gates vs NB13/coverage; September 15/21). Nine shortlist feature estimates and intervals agree across saved revisions. Exact cause and canonical rerun remain open. The original CSV paths were absent, but tracked Parquet equivalents exist at pinned revisions. A read-only local pre/postflight check is in `scripts/portfolio/check_nb16_consistency.py`.
