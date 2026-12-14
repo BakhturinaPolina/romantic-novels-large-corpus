@@ -76,7 +76,7 @@ Each cohort row includes aggregated Goodreads-style fields from the design frame
 
 Metadata tables: `data/raw/romance_subdataset_filtered_v3/subsampling_metadata/romance_subdataset_filtered_v3_full.csv`.
 
-**Analysis frame (Stage 10 / Stage 11):** one work with a missing Goodreads rating is dropped, leaving **n = 15,999 books** and **8,263 authors** in the confirmatory frame. Tier splits are **low = 5,389 · mid = 5,524 · high = 5,086** (NB13 [`sanity_summary.csv`](results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/sanity_summary.csv), [`tier_sizes.csv`](results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/tier_sizes.csv)).
+**Analysis frame (Stage 10 / Stage 11):** one work with a missing Goodreads rating is dropped, leaving **n = 15,999 books** and **8,263 authors** in the confirmatory frame. Tier splits are **low = 5,389 · mid = 5,524 · high = 5,086** (NB13 [`sanity_summary.parquet`](results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/sanity_summary.parquet), [`tier_sizes.parquet`](results/stage11_refined_construct_analysis/v4_l12_granular_final_call49/notebook_analysis/13_final_statistical_tests/tables/tier_sizes.parquet)).
 
 ### On-disk layout (Stages 01–05b)
 

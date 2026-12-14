@@ -1,0 +1,71 @@
+{
+  "created": "2026-12-09",
+  "base_commit": "2aaddfb5aac21573629f72fe16a8bfc10ccdd5c9",
+  "branch": "portfolio/report-draft-2026-12-09",
+  "run_id": "v4_l12_granular_final_call49",
+  "model": "call_49",
+  "corpus": "English-only v3",
+  "analysis_books": 15999,
+  "analysis_authors": 8263,
+  "rating_tiers": {
+    "low": 5389,
+    "middle": 5524,
+    "high": 5086
+  },
+  "primary_effect_gate": {
+    "absolute_cliffs_delta_min": 0.11,
+    "ci_excludes_zero": true,
+    "predicted_direction_required_for_parent_hypothesis": true
+  },
+  "sources": {
+    "notebooks/08_refined_construct_analysis/13_final_statistical_tests.ipynb": "c189a7b15bc58b9734e916f5f6e32c9f94c51417",
+    "notebooks/08_refined_construct_analysis/16_refined_goodreads_quality_reach.ipynb": "4e1f5c3a3bbac5698a8abad58138b870640dd15e",
+    "SCIENTIFIC_README.md": "63cc533637a0a0599f3bfbfcf1238284a8d88a7a"
+  },
+  "verification": "Saved executed notebook outputs inspected; no reruns or raw-data verification. Source CSVs requested from GitHub returned 404. Notebook cell indices zero-based.",
+  "historical_pilot": "92-book billionaire pilot; not part of current analysis",
+  "publication": "Draft branch only; no novel text, raw ratings, or model weights added.",
+  "nb16_reconciliation": {
+    "candidate_commit": "bb5e9cb2e1e5d6aef838c1cbaafb319620c39dd5",
+    "conflicting_commit": "c0093c4a4aa1809cdc2bb23f689acffe0275c600",
+    "gate_matches": {
+      "august": "21/21",
+      "september": "15/21"
+    },
+    "report_policy": "Use only cross-version identical estimates pending input-pinned rerun. Archived shortlist is separately available.",
+    "manifest": "results/portfolio/nb16_reconciliation.json"
+  },
+  "nb14_nb15_audit": {
+    "manifest": "results/portfolio/nb14_nb15_audit_manifest.json",
+    "content_audit": "results/portfolio/nb14_nb15_content_audit.md",
+    "source_commits": [
+      "bb5e9cb2e1e5d6aef838c1cbaafb319620c39dd5",
+      "c0093c4a4aa1809cdc2bb23f689acffe0275c600"
+    ],
+    "policy": "Exploratory only. Topic/leaf richness and qualified relative embodiment in draft; semantic holds E5 and S4/S8; version-sensitive NB14 constructs withheld."
+  },
+  "portfolio_revision": {
+    "version": "0.2",
+    "report_path": "docs/index.html",
+    "report_commit": "be1681488eeaba00b375530cbc3666060bf57555",
+    "status": "editorial draft; no new run",
+    "static_checks": {
+      "bytes": 58843,
+      "unique_ids": true,
+      "anchors_resolved": true,
+      "figures": 9,
+      "figures_closed": 9,
+      "forest_rows": 33,
+      "details": 7,
+      "details_closed": 7,
+      "no_remote_runtime": true,
+      "no_placeholder": true,
+      "body_closed": true
+    },
+    "limitations": [
+      "No browser rendering tested",
+      "Cohort exclusion reason unresolved",
+      "Version-sensitive NB16/NB14 and semantically mixed EES findings withheld from headline claims"
+    ]
+  }
+}

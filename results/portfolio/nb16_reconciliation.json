@@ -1,0 +1,63 @@
+{
+  "audit_date": "2026-12-09",
+  "canonical_candidate": {
+    "commit": "bb5e9cb2e1e5d6aef838c1cbaafb319620c39dd5",
+    "notebook_blob": "47de003d14ee63ed914e0fa4c1e47df76c582483",
+    "features": 76,
+    "gate_agreement_with_nb13": "21/21"
+  },
+  "conflicting": {
+    "commit": "c0093c4a4aa1809cdc2bb23f689acffe0275c600",
+    "notebook_blob": "4e1f5c3a3bbac5698a8abad58138b870640dd15e",
+    "features": 74,
+    "gate_agreement_with_nb13": "15/21"
+  },
+  "nb13_blob": "c189a7b15bc58b9734e916f5f6e32c9f94c51417",
+  "coverage_blob": "aea5e2d8c409926bbe2ba8726c9160a55bc39067",
+  "changed_notebook_source_cells_zero_based": [
+    19,
+    22,
+    24,
+    28
+  ],
+  "mismatch_features": [
+    "RLR_emotional_vs_explicit",
+    "RLR_darkness_vs_tenderness",
+    "RAX_emotional_reassurance",
+    "RAX_explicit_sex",
+    "RAX_nonexplicit_affection",
+    "RAX_tenderness_core"
+  ],
+  "stable_shortlist_features": [
+    "RAX_appearance_grooming",
+    "EES_body_grooming",
+    "EES_looked_at_body",
+    "EXP_practical_care_strict",
+    "RAX_relational_darkness",
+    "EES_felt_body",
+    "EES_family_presence",
+    "taxonomy_n_eff",
+    "EES_supportive_social_embeddedness"
+  ],
+  "verification": "Read saved notebook HTML outputs programmatically; tracked Parquet files confirmed via blob hashes; no model refit; no raw-data regression rerun.",
+  "decision": "Use the August snapshot as the internally consistent historical candidate; only identical cross-version estimates are reportable in the portfolio until an input-pinned rerun. No silent replacement of notebook outputs.",
+  "parquet_blobs": {
+    "nb13_final_all_effects": "f38e481b2403a149686d1689df3c8ac91bbf1132",
+    "registry": {
+      "august": "b496b9de5ca5b75710545b27ba144c8d63ea100b",
+      "september": "5cd72858f5c042d2ac920f45145591da94d70aff"
+    },
+    "betas_wide": {
+      "august": "b812868fcff257ceb4988e5e180a334c596efad6",
+      "september": "c5b69c3bebf1e0b3b71dd0b0d11dadb9543472dc"
+    },
+    "counts": {
+      "august": "6f96f0afd94f825ece1d07395b140feb41ee2c25",
+      "september": "640384ccdd7dccef0580279cf9bec2c6af49a3d6"
+    },
+    "shortlist": {
+      "august": "5bd89a843698d7c4799811311dd502a480daab51",
+      "september": "c53b3499dd3770409aedfa504a3d16ad73f6685c"
+    }
+  }
+}
