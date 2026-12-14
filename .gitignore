@@ -46,6 +46,13 @@ transfer_bundle/
 *.sqlite
 *.db
 
+# Keep portfolio / docs landing artifacts discoverable despite the broad
+# *.html / *.csv rules above (tracked files were already force-added).
+!docs/**/*.html
+!docs/*.html
+!results/portfolio/**
+!results/portfolio/**/*
+
 # Archived legacy 100-novel pareto pretest scripts
 src/legacy/100_novels_script_legacy_pareto/
 
