@@ -15,10 +15,11 @@
 The portfolio report is a **tracked HTML file**, not a live GitHub Pages site. A GitHub blob view is source text; it is not the intended reading experience.
 
 1. Open [`docs/index.html`](docs/index.html) from a clone (or download that file) in a desktop browser.
-2. No Python, model weights, or internet connection are required to read the report itself.
-3. Provenance and withheld claims: [`results/portfolio/evidence_registry.csv`](results/portfolio/evidence_registry.csv), [`results/portfolio/audit.md`](results/portfolio/audit.md), [`results/portfolio/snapshot.json`](results/portfolio/snapshot.json).
+2. Use the **Dark mode** toggle; the report is self-contained (inline CSS/JS/SVG).
+3. Provenance: [`results/portfolio/evidence_registry.csv`](results/portfolio/evidence_registry.csv), [`results/portfolio/audit.md`](results/portfolio/audit.md), [`results/portfolio/snapshot.json`](results/portfolio/snapshot.json).
+4. Model-selection evidence (480 BO trials × 3 embedding families): [`results/portfolio/model_selection_trials.csv`](results/portfolio/model_selection_trials.csv). Rebuild with `python scripts/portfolio/build_model_selection_evidence.py`.
 
-The HTML is an **editorial draft built from saved notebook outputs**, not a fresh statistical rerun. An offline editorial revision (v0.3) also exists as a private local candidate and is **not** substituted for the tracked report here.
+The HTML is a **finalized portfolio report built from saved notebook and Stage 03/04 trial outputs**, not a fresh statistical rerun of Stage 10/11.
 
 ---
 
@@ -41,9 +42,10 @@ Primary Stage 11 H1–H6 verdicts (from saved NB13 outputs) are summarized in [`
 
 | Start here | Why |
 |------------|-----|
-| [`docs/index.html`](docs/index.html) | Narrative + figures for a research/engineering reviewer |
+| [`docs/index.html`](docs/index.html) | Final portfolio narrative + interactive figures (light/dark) |
 | [`results/portfolio/evidence_registry.csv`](results/portfolio/evidence_registry.csv) | Claim → value → source notebook/cell → status |
-| [`results/portfolio/nb16_reconciliation.md`](results/portfolio/nb16_reconciliation.md) | August vs September NB16 gates; what is withheld |
+| [`results/portfolio/model_selection_trials.csv`](results/portfolio/model_selection_trials.csv) | Embedding-family BO trials for the Pareto panel |
+| [`results/portfolio/nb16_reconciliation.md`](results/portfolio/nb16_reconciliation.md) | August vs September NB16 gates; cross-version notes |
 | [`SCIENTIFIC_README.md`](SCIENTIFIC_README.md) | Methods, hypotheses, corpus definitions |
 | [`results/portfolio/storyboard.md`](results/portfolio/storyboard.md) | Intended report structure and figure holds |
 
@@ -105,7 +107,7 @@ Other romance repositories on this machine are **out of scope** for this project
 
 Confirmatory gate (pre-set): predicted direction, bootstrap CI excluding zero, and |Cliff’s δ| ≥ 0.11 on the Stage 11 primary contrasts. Multiplicity and author clustering are handled in Stage 10/11 code and tests; see [`SCIENTIFIC_README.md`](SCIENTIFIC_README.md).
 
-**Withheld from headlines until a pinned NB16 rerun:** version-sensitive richness/construct estimates and historical shortlist rows whose signs or gates differ between August and September NB16 saves ([`nb16_reconciliation.md`](results/portfolio/nb16_reconciliation.md)). Cross-version **identical** pairs (including grooming) may be shown with their original limitations. Exploratory Stage 11 embodiment / emotion measures stay labeled exploratory; semantic holds are not promoted as confirmed effects.
+NB16 tables on `main` were reconciled to a pinned-input rerun (post-PASS). Cross-version August vs September differences remain documented in [`nb16_reconciliation.md`](results/portfolio/nb16_reconciliation.md); do not silently pool incompatible snapshots. Exploratory Stage 11 embodiment / emotion measures stay labeled exploratory; semantic holds are not promoted as confirmed effects. Model selection uses pretrained sentence embeddings + BERTopic HPO — not neural fine-tuning.
 
 ---
 
