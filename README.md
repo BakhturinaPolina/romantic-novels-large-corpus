@@ -1,78 +1,28 @@
-# What Gets Read Is Not What Gets Loved
+# Themes and Reader Ratings in Romance Novels
 
-**Research question.** Which thematic patterns in modern romance novels track with reader *appreciation* (ratings) versus *reach* (how widely a book is rated)—and which hypothesized literary constructs survive measurement refinement?
+This project examines how the themes of English-language romance novels relate to two Goodreads outcomes — the average score a book receives and the number of ratings it attracts. The first captures how readers who rated a book evaluated it. The second provides a measure of its visibility among Goodreads users. Neither directly measures readership.
 
-**Current status (supported).** On a confirmatory analysis frame of **15,999 books** and **8,263 authors** (English-only v3 modeling corpus; one work dropped for a missing rating), none of the six pre-registered Stage 11 hypotheses is simply confirmed. Several are unmeasurable or contradicted after contextual refinement; exploratory two-channel contrasts remain draft evidence. Reach is operationalized as **rating count**, not observed reading.
+The analysis connects sentence-level topic modeling with book-level statistical comparisons. Its central methodological question is how to turn clusters of similar sentences into defensible measures of literary concepts such as commitment, protectiveness and narrative resolution.
 
-**Author contribution.** End-to-end research engineering: EPUB → sentence corpus, GPU BERTopic search, taxonomy mapping, Stage 10/11 hypothesis tests, construct freezes, and a self-contained portfolio report with an evidence registry.
+## Corpus and methods
 
-**One limitation.** Rating count is a **reach proxy**. It does not measure whether a book was finished, reread, or liked in the wild. Shrinkage of ratings toward the prior also partly depends on the number of ratings, so “shrunk quality vs reach” is not a fully independent pair.
+The language screen retained 16,000 novels. The statistical analysis covers 15,999 books by 8,263 authors.
 
----
+1. **Topic modeling.** The pipeline extracts sentences from EPUB files and encodes them with pretrained sentence transformers. BERTopic models are fitted on a stratified sample of about 500,000 sentences. Bayesian optimization compares topic coherence and diversity across 480 trials, 160 for each of three embedding models.
+2. **Thematic measurement.** The selected model assigns topics to sentences. A thematic taxonomy groups related topics into book-level measures. Contextual checks assess whether the passages behind each measure express the intended literary concept. For hypotheses about narrative development, the analysis also tracks where passages occur within each book.
+3. **Statistical analysis.** Six prespecified hypotheses compare high- and low-rated books using effect sizes and bootstrap intervals. The analysis accounts for books by the same author. A separate set of regression models examines how themes relate to adjusted ratings and rating counts.
 
-## Inspect the demo (≈30 seconds)
+## Research status
 
-The portfolio report is a **tracked HTML file**, not a live GitHub Pages site. A GitHub blob view is source text; it is not the intended reading experience.
+After the thematic measures were refined, none of the six hypotheses met all confirmation criteria. Some proposed concepts could no longer be measured reliably enough to test. The [scientific documentation](SCIENTIFIC_README.md) gives the measurement decisions and outcomes for each hypothesis. The [research report](docs/index.html) presents the model selection, group comparisons and exploratory regressions.
 
-1. Open [`docs/index.html`](docs/index.html) from a clone (or download that file) in a desktop browser.
-2. Use the **Dark mode** toggle; the report is self-contained (inline CSS/JS/SVG).
-3. Provenance: [`results/portfolio/evidence_registry.csv`](results/portfolio/evidence_registry.csv), [`results/portfolio/audit.md`](results/portfolio/audit.md), [`results/portfolio/snapshot.json`](results/portfolio/snapshot.json).
-4. Model-selection evidence (480 BO trials × 3 embedding families): [`results/portfolio/model_selection_trials.csv`](results/portfolio/model_selection_trials.csv). Rebuild with `python scripts/portfolio/build_model_selection_evidence.py`.
+## Reproducibility
 
-The HTML is a **finalized portfolio report built from saved notebook and Stage 03/04 trial outputs**, not a fresh statistical rerun of Stage 10/11.
+The public checkout includes the analysis code, notebooks, configuration files and aggregate results. The [evidence registry](results/portfolio/evidence_registry.csv) links reported estimates to their source analyses.
 
----
+### Full modeling environment
 
-## One evidence-backed example
-
-**Grooming / self-presentation** (stable across the reconciled NB16 shortlists; secondary reportable):
-
-| Channel | Standardized β | 95% CI (approx.) |
-|---------|----------------|------------------|
-| Appreciation (shrunk rating) | −0.152 | [−0.186, −0.117] |
-| Reach (rating count) | +0.070 | [+0.049, +0.092] |
-
-Same textual feature, opposite associations with the two outcomes—with a visible zero line in the report’s paired coefficient view. Effect direction depends on which outcome is coded. This illustrates the title claim; it is not a license to treat every theme as double-signed.
-
-Primary Stage 11 H1–H6 verdicts (from saved NB13 outputs) are summarized in [`SCIENTIFIC_README.md`](SCIENTIFIC_README.md) and `final_verdict_table.md` under the Stage 11 notebook_analysis tables. Failed measurement ≠ a null finding.
-
----
-
-## Reading map
-
-| Start here | Why |
-|------------|-----|
-| [`docs/index.html`](docs/index.html) | Final portfolio narrative + interactive figures (light/dark) |
-| [`results/portfolio/evidence_registry.csv`](results/portfolio/evidence_registry.csv) | Claim → value → source notebook/cell → status |
-| [`results/portfolio/model_selection_trials.csv`](results/portfolio/model_selection_trials.csv) | Embedding-family BO trials for the Pareto panel |
-| [`results/portfolio/nb16_reconciliation.md`](results/portfolio/nb16_reconciliation.md) | August vs September NB16 gates; cross-version notes |
-| [`SCIENTIFIC_README.md`](SCIENTIFIC_README.md) | Methods, hypotheses, corpus definitions |
-| [`results/portfolio/storyboard.md`](results/portfolio/storyboard.md) | Intended report structure and figure holds |
-
-Deeper replication (configs, `src/`, notebooks, tests) stays in-tree. Aggregate portfolio artifacts are safe to browse; **novel text, raw reviews, and model weights are not in the public draft**.
-
----
-
-## Units that must not be collapsed
-
-| Unit | What it is | Do not confuse with |
-|------|------------|---------------------|
-| Upstream EPUB collection | Historical download scale cited in older docs (~17.5k works) | Analytical sample |
-| v3 English-only corpus | 16,460 assessed → **16,000** retained / 460 excluded ([`v3_filtering_manifest.json`](data/raw/romance_subdataset_filtered_v3/v3_filtering_manifest.json)) | 15,999 analysis frame |
-| Stage 10/11 analysis frame | **15,999 books / 8,263 authors**; tiers low/mid/high = **5,389 / 5,524 / 5,086** | Upstream EPUB counts |
-| 92-book pilot | Historical pilot generation | Current call_49 / Stage 11 results |
-| Raw vs weighted vs shrunk rating | Different Goodreads score constructions | “How much the book was read” |
-| Reach | `ratings_count` (and transforms used in NB16) | Actual reading or attention minutes |
-
-Active model snapshot for the portfolio: **`v4_l12_granular_final_call49`** ([`snapshot.json`](results/portfolio/snapshot.json)).
-
----
-
-## Quickstart (fresh clone)
-
-**View-only (recommended first step):** clone and open `docs/index.html` as above.
-
-**Run pipeline code** (GPU research environment; private corpora required):
+Training requires Python 3.12+, CUDA 12.x, a compatible GPU and local corpus files. The original novels, sentence data, model weights and raw optimization logs are excluded from the public checkout. Rebuilding the aggregate trial table requires those logs.
 
 ```bash
 git clone https://github.com/BakhturinaPolina/romantic-novels-large-corpus.git
@@ -85,31 +35,7 @@ cp .env.example .env   # add secrets only if you use LLM labeling stages
 python -m src.common.check_gpu_setup
 ```
 
-Requirements for full modeling: **Python 3.12+**, **CUDA 12.x** (~6GB VRAM), and local sentence CSVs / embeddings that are **not** shipped in a typical clone. Stage entry points: `make stage01` … or `python -m src.stage03_train.cli …` (see [`Makefile`](Makefile) and [`docker/README.md`](docker/README.md)).
-
-**Expected view-only output.** A standalone HTML report with an executive summary, reach–appreciation framing, paired coefficients, and expandable evidence tables—readable offline.
-
-**Expected modeling output (if you have data).** Experiment trees under `results/experiments/`, selection under `results/selection/`, Stage 11 under `results/stage11_refined_construct_analysis/`. Do not treat a laptop that already holds ignored corpora as proof that a fresh clone reproduces estimates.
-
----
-
-## Data access and restricted steps
-
-- Public draft evidence: portfolio registry, audits, snapshot, scientific README, aggregate tables/figures already tracked.
-- Restricted / local-only: EPUB and sentence corpora, Goodreads-linked raw fields beyond aggregates, review text, BERTopic weights, `lean_topic_review` private outputs (already ignore-ruled).
-- LLM stages need an API key in `.env` (see `.env.example`); modeling stages that only use local embeddings do not.
-
-Other romance repositories on this machine are **out of scope** for this project’s cleanup and claims.
-
----
-
-## Methods and uncertainty
-
-Confirmatory gate (pre-set): predicted direction, bootstrap CI excluding zero, and |Cliff’s δ| ≥ 0.11 on the Stage 11 primary contrasts. Multiplicity and author clustering are handled in Stage 10/11 code and tests; see [`SCIENTIFIC_README.md`](SCIENTIFIC_README.md).
-
-NB16 tables on `main` were reconciled to a pinned-input rerun (post-PASS). Cross-version August vs September differences remain documented in [`nb16_reconciliation.md`](results/portfolio/nb16_reconciliation.md); do not silently pool incompatible snapshots. Exploratory Stage 11 embodiment / emotion measures stay labeled exploratory; semantic holds are not promoted as confirmed effects. Model selection uses pretrained sentence embeddings + BERTopic HPO — not neural fine-tuning.
-
----
+The [Makefile](Makefile) defines the pipeline stages. Only the LLM labeling steps require an API key.
 
 ## License and credit
 
